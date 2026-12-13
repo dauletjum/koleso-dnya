@@ -1,0 +1,18 @@
+name: Убрать или поправить задание
+description: Задание устарело, не работает ссылка или формулировка странная
+title: "№ "
+labels: ["правка"]
+body:
+  - type: input
+    id: num
+    attributes:
+      label: Номер задания
+      description: Он внизу карточки, например № 420
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Что не так
+    validations:
+      required: true
