@@ -1,13 +1,13 @@
 name: Убрать или поправить задание
 description: Задание устарело, не работает ссылка или формулировка странная
-title: "№ "
+title: "Правка: "
 labels: ["правка"]
 body:
   - type: input
     id: num
     attributes:
-      label: Номер задания
-      description: Он внизу карточки, например № 420
+      label: Текст задания
+      description: Скопируйте его с карточки
     validations:
       required: true
   - type: textarea
