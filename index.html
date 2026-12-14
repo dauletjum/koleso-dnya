@@ -88,14 +88,13 @@ let pool=[];try{pool=JSON.parse($('#pool').textContent).tasks}catch{}
 try{const r=await fetch('tasks.json?'+Date.now(),{cache:'no-store'});if(r.ok){const j=await r.json();if(Array.isArray(j.tasks)&&j.tasks.length)pool=j.tasks}}catch{}
 pool=pool.map(t=>typeof t==='string'?t:(t&&(t.d||t.t))||'').filter(Boolean);
 function pl(n,a){return a[(n%10===1&&n%100!==11)?0:(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20))?1:2]}
-const ls={get(k,d){try{const v=localStorage.getItem(k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
 const rnd=()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296;
 const pick=()=>pool[Math.floor(rnd()*pool.length)];
 /* no repeats until the whole pool has been seen; never the same site twice in a row */
 const site=t=>((t.match(/[A-Z][\w'’.!-]*(?: [A-Z&][\w'’.!-]*)*/)||t.match(/«[^»]+»/)||[''])[0]).toLowerCase();
+let seen=new Set();/* only in memory: resets on reload */
 function pickWin(prev){
-  let seen=new Set(ls.get('tyler:seen',[]));
   let left=pool.filter(t=>!seen.has(t));
   if(!left.length){seen=new Set();left=pool.slice()}
   const ps=prev?site(prev):'';
@@ -103,16 +102,16 @@ function pickWin(prev){
   if(!cand.length)cand=left.filter(t=>t!==prev);
   if(!cand.length)cand=left;
   const w=cand[Math.floor(rnd()*cand.length)];
-  seen.add(w);ls.set('tyler:seen',[...seen]);
+  seen.add(w);
   return w;
 }
 function fillers(n){const out=[],used=new Set();let g=0;while(out.length<n&&g++<n*20){const t=pick();if(!used.has(t)||used.size>=pool.length){used.add(t);out.push(t)}}while(out.length<n)out.push(pick());return out}
 
 /* sound: a soft click per card, a short chord at the end */
-let sound=ls.get('tyler:sound',true),ac,lt=0;
+let sound=true,ac,lt=0;
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4z"/>',ON='<path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>',OFF='<path d="m16 9 5 6m0-6-5 6"/></svg>';
 const sndUI=()=>{$('#snd').innerHTML=SPK+(sound?ON:OFF);$('#snd').setAttribute('aria-label',sound?'Выключить звук':'Включить звук')};sndUI();
-$('#snd').onclick=()=>{sound=!sound;ls.set('tyler:sound',sound);sndUI()};
+$('#snd').onclick=()=>{sound=!sound;sndUI()};
 const audio=()=>{if(!sound)return null;if(!ac){try{ac=new(window.AudioContext||window.webkitAudioContext)()}catch{ac=null}}if(ac&&ac.state==='suspended')ac.resume().catch(()=>{});return ac};
 function tick(){const n=performance.now();if(n-lt<28)return;lt=n;const a=audio();if(!a)return;const t=a.currentTime,o=a.createOscillator(),g=a.createGain(),f=a.createBiquadFilter();o.type='square';o.frequency.setValueAtTime(1800,t);o.frequency.exponentialRampToValueAtTime(600,t+.02);f.type='bandpass';f.frequency.value=2400;g.gain.setValueAtTime(.035,t);g.gain.exponentialRampToValueAtTime(.0001,t+.035);o.connect(f).connect(g).connect(a.destination);o.start(t);o.stop(t+.04)}
 function chime(){const a=audio();if(!a)return;[523.25,783.99,1046.5].forEach((fq,k)=>{const t=a.currentTime+k*.07,o=a.createOscillator(),g=a.createGain();o.type='sine';o.frequency.value=fq;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.045,t+.02);g.gain.exponentialRampToValueAtTime(.0001,t+.9);o.connect(g).connect(a.destination);o.start(t);o.stop(t+.95)})}
@@ -154,7 +153,7 @@ function spin(){
   function settle(at){/* glide the last bit so the card sits dead centre */
     const target=centerOf(WIN),s0=performance.now(),d=RM.matches?0:520;
     const g=n=>{const p=d?Math.min(1,(n-s0)/d):1;setX(at+(target-at)*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(g);else done()};requestAnimationFrame(g)}
-  function done(){spinning=false;cur=WIN;cards[WIN].classList.add('win');chime();ls.set('tyler:last',win);show(win,true);$('#go').disabled=false;$('#again').disabled=false}
+  function done(){spinning=false;cur=WIN;cards[WIN].classList.add('win');chime();show(win,true);$('#go').disabled=false;$('#again').disabled=false}
 }
 let cur=0;
 function show(t,anim){$('#go').hidden=true;const r=$('#res');r.hidden=false;$('#rt').textContent=t;r.classList.remove('show');if(anim){void r.offsetWidth;r.classList.add('show')}}
@@ -162,8 +161,8 @@ $('#go').onclick=spin;$('#again').onclick=spin;
 addEventListener('keydown',e=>{if(e.code==='Space'&&!e.repeat&&!/BUTTON|INPUT|TEXTAREA/.test(document.activeElement?.tagName)){e.preventDefault();spin()}});
 roll.addEventListener('click',()=>{if(!spinning)spin()});
 
-/* first view: a still strip, or the last task this browser got */
-const last=ls.get('tyler:last',null);
+/* first view: a still strip */
+const last=null;
 const first=fillers(N);
 if(last&&pool.includes(last))first[6]=last;
 build(first);cur=6;setX(centerOf(6));
