@@ -2097,6 +2097,41 @@
 "t": "Посмотреть топ лучших мультфильмов и выбрать, какой посмотришь следующим",
 "u": "https://duckduckgo.com/?q=%5CIMDb%20top%20rated%20animation%20movies",
 "k": "site"
+},
+{
+"t": "Прочитать самую новую статью, только что созданную в Википедии",
+"u": "https://ru.wikipedia.org/wiki/Special:NewPages",
+"k": "read"
+},
+{
+"t": "Посмотреть, что люди правят в Википедии прямо сейчас, и найти самую странную правку",
+"u": "https://ru.wikipedia.org/wiki/Special:RecentChanges",
+"k": "read"
+},
+{
+"t": "Посмотреть видео, которое загрузили на YouTube меньше часа назад",
+"u": "https://www.youtube.com/results?search_query=IMG&sp=CAI%253D",
+"k": "video"
+},
+{
+"t": "Прочитать самый свежий пост на Reddit",
+"u": "https://www.reddit.com/r/all/new/",
+"k": "read"
+},
+{
+"t": "Прочитать самый свежий пост на Пикабу",
+"u": "https://pikabu.ru/new",
+"k": "read"
+},
+{
+"t": "Прочитать самые свежие отзывы об Эйфелевой башне в Google Картах",
+"u": "https://www.google.com/maps/search/Eiffel%20Tower",
+"k": "read"
+},
+{
+"t": "Послушать самый свежий трек, который загрузили на Bandcamp",
+"u": "https://bandcamp.com/discover",
+"k": "listen"
 }
 ]
 }
