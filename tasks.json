@@ -2104,11 +2104,6 @@
 "k": "read"
 },
 {
-"t": "Посмотреть, что люди правят в Википедии прямо сейчас, и найти самую странную правку",
-"u": "https://ru.wikipedia.org/wiki/Special:RecentChanges",
-"k": "read"
-},
-{
 "t": "Посмотреть видео, которое загрузили на YouTube меньше часа назад",
 "u": "https://www.youtube.com/results?search_query=IMG&sp=CAI%253D",
 "k": "video"
