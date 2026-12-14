@@ -2067,6 +2067,16 @@
 "t": "Пройти тест на внимание: посчитать передачи мяча в видео",
 "u": "https://www.youtube.com/results?search_query=selective%20attention%20test%20Simons",
 "k": "test"
+},
+{
+"t": "Посмотреть одну серию самого высокооценённого аниме",
+"u": "https://myanimelist.net/topanime.php",
+"k": "site"
+},
+{
+"t": "Посмотреть одну серию самого низкооценённого аниме",
+"u": "https://duckduckgo.com/?q=%5Clowest%20rated%20anime%20myanimelist",
+"k": "site"
 }
 ]
 }
