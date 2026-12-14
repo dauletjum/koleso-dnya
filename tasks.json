@@ -2082,6 +2082,21 @@
 "t": "Сделать своего персонажа для D&D",
 "u": "https://www.dndbeyond.com/characters/builder",
 "k": "site"
+},
+{
+"t": "Посмотреть топ лучших видеоигр всех времён и найти, во что ты ещё не играл",
+"u": "https://www.metacritic.com/browse/game/",
+"k": "site"
+},
+{
+"t": "Посмотреть топ-250 лучших фильмов и посчитать, сколько из них ты видел",
+"u": "https://www.imdb.com/chart/top/",
+"k": "site"
+},
+{
+"t": "Посмотреть топ лучших мультфильмов и выбрать, какой посмотришь следующим",
+"u": "https://duckduckgo.com/?q=%5CIMDb%20top%20rated%20animation%20movies",
+"k": "site"
 }
 ]
 }
