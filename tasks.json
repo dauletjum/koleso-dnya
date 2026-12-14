@@ -122,7 +122,7 @@
 },
 {
 "t": "Пройти «I'm Not a Robot» на neal.fun как можно дальше",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/not-a-robot/",
 "k": "game"
 },
 {
@@ -132,27 +132,27 @@
 },
 {
 "t": "Нарисовать 5 логотипов по памяти в Draw Logos From Memory",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/logos-from-memory/",
 "k": "game"
 },
 {
 "t": "Нарисовать 3 созвездия в Constellation Draw",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/constellation-draw/",
 "k": "game"
 },
 {
 "t": "Ответить в Let's Settle This на 20 вопросов и посмотреть, с кем ты в большинстве",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/lets-settle-this/",
 "k": "game"
 },
 {
 "t": "Попробовать Sell! Sell! Sell! на neal.fun",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/sell-sell-sell/",
 "k": "game"
 },
 {
 "t": "Сыграть на neal.fun в Wiki Spy",
-"u": "https://neal.fun/",
+"u": "https://neal.fun/wiki-spy/",
 "k": "game"
 },
 {
@@ -1853,7 +1853,7 @@
 "Сделать 15 обратных отжиманий от стула",
 {
 "t": "Угадать в Who Was Alive? год рождения трёх знаменитостей",
-"u": "https://duckduckgo.com/?q=%5Cwho%20was%20alive%20game%20birth%20year%20celebrities",
+"u": "https://neal.fun/who-was-alive/",
 "k": "game"
 },
 {
