@@ -2186,6 +2186,56 @@
 "t": "Посмотреть самые странные дома в категории OMG! на Airbnb",
 "u": "https://duckduckgo.com/?q=%5Cairbnb%20OMG%20category%20unique%20homes",
 "k": "site"
+},
+{
+"t": "Написать письмо себе в будущее на FutureMe",
+"u": "https://www.futureme.org",
+"k": "site"
+},
+{
+"t": "Послушать ASMR 5 минут",
+"u": "https://www.youtube.com/results?search_query=ASMR",
+"k": "listen"
+},
+{
+"t": "Посмотреть топ мемов недели на r/memes",
+"u": "https://www.reddit.com/r/memes/top/?t=week",
+"k": "site"
+},
+{
+"t": "Посмотреть первый музыкальный клип в рекомендациях YouTube",
+"u": "https://www.youtube.com",
+"k": "video"
+},
+{
+"t": "Раскрыть дело в Unusual Suspects",
+"u": "https://neal.fun/unusual-suspects/",
+"k": "game"
+},
+{
+"t": "Придумать свой айфон в Design the next iPhone",
+"u": "https://neal.fun/design-the-next-iphone/",
+"k": "game"
+},
+{
+"t": "Пройти Dark Patterns и не попасться на уловки сайтов",
+"u": "https://neal.fun/dark-patterns/",
+"k": "game"
+},
+{
+"t": "Сложить бумагу в Paper, пока она не станет толще Вселенной",
+"u": "https://neal.fun/paper/",
+"k": "game"
+},
+{
+"t": "Сыграть 3 раунда в Battle Draw",
+"u": "https://neal.fun/battle-draw/",
+"k": "game"
+},
+{
+"t": "Потратить 10 миллиардов на сайте Spend Elon Musk's Money",
+"u": "https://neal.fun/spend-elon/",
+"k": "game"
 }
 ]
 }
