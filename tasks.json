@@ -551,7 +551,7 @@
 "k": "game"
 },
 {
-"t": "Назвать все страны мира на Sporcle за 15 минут",
+"t": "Попробовать назвать все страны мира на Sporcle за 15 минут",
 "u": "https://www.sporcle.com",
 "k": "game"
 },
@@ -1426,7 +1426,7 @@
 "k": "game"
 },
 {
-"t": "Решить The Mini Crossword от New York Times меньше чем за 2 минуты",
+"t": "Решить The Mini Crossword от New York Times",
 "u": "https://www.nytimes.com/crosswords/game/mini",
 "k": "game"
 },
@@ -1446,7 +1446,7 @@
 "k": "game"
 },
 {
-"t": "Добраться между двумя статьями на Wikispeedruns быстрее минуты",
+"t": "Добраться между двумя статьями на Wikispeedruns",
 "u": "https://wikispeedruns.com",
 "k": "game"
 },
@@ -1501,7 +1501,7 @@
 "k": "read"
 },
 {
-"t": "Прочитать любую статью из Википедии «Список необычных смертей» и выбрать самую нелепую",
+"t": "Прочитать в Википедии «Список необычных смертей» и выбрать самую нелепую",
 "u": "https://ru.wikipedia.org/w/index.php?search=%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA%20%D0%BD%D0%B5%D0%BE%D0%B1%D1%8B%D1%87%D0%BD%D1%8B%D1%85%20%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B5%D0%B9",
 "k": "read"
 },
