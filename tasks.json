@@ -1,7 +1,7 @@
 {
 "tasks": [
 {
-"t": "Сыграть 3 раунда в GeoGuessr или похожую игру",
+"t": "Сыграть 3 раунда в GeoGuessr",
 "u": "https://www.geoguessr.com",
 "k": "game"
 },
@@ -16,22 +16,12 @@
 "k": "game"
 },
 {
-"t": "Сыграть 3 раунда в GeoGuessr только по странам Азии",
-"u": "https://www.geoguessr.com",
-"k": "game"
-},
-{
 "t": "Угадать страну в GeoGuessr только по языку на вывесках",
 "u": "https://www.geoguessr.com",
 "k": "game"
 },
 {
 "t": "Угадать в City Guesser город по звукам улицы",
-"u": "https://virtualvacation.us/guess",
-"k": "game"
-},
-{
-"t": "Угадать в City Guesser 3 города подряд с точностью до 500 км",
 "u": "https://virtualvacation.us/guess",
 "k": "game"
 },
@@ -46,28 +36,13 @@
 "k": "game"
 },
 {
-"t": "Найти в GeoGuessr-подобной игре Кыргызстан и узнать по горам",
-"u": "https://openguessr.com",
-"k": "game"
-},
-{
 "t": "Попробовать Seterra: карта Европы",
-"u": "https://www.geoguessr.com/seterra",
-"k": "game"
-},
-{
-"t": "Попробовать Seterra: страны Африки",
 "u": "https://www.geoguessr.com/seterra",
 "k": "game"
 },
 {
 "t": "Попробовать Back of Your Hand на улицах своего города",
 "u": "https://backofyourhand.com",
-"k": "game"
-},
-{
-"t": "Дойти в The Password Game до 10-го правила",
-"u": "https://neal.fun/password-game/",
 "k": "game"
 },
 {
@@ -121,7 +96,7 @@
 "k": "game"
 },
 {
-"t": "Пройти «I'm Not a Robot» на neal.fun как можно дальше",
+"t": "Пройти «I'm Not a Robot» как можно дальше",
 "u": "https://neal.fun/not-a-robot/",
 "k": "game"
 },
@@ -146,12 +121,12 @@
 "k": "game"
 },
 {
-"t": "Попробовать Sell! Sell! Sell! на neal.fun",
+"t": "Попробовать Sell! Sell! Sell!",
 "u": "https://neal.fun/sell-sell-sell/",
 "k": "game"
 },
 {
-"t": "Сыграть на neal.fun в Wiki Spy",
+"t": "Сыграть в Wiki Spy",
 "u": "https://neal.fun/wiki-spy/",
 "k": "game"
 },
@@ -196,16 +171,6 @@
 "k": "game"
 },
 {
-"t": "Сыграть 3 раунда в Gartic Phone в режиме анимации",
-"u": "https://garticphone.com",
-"k": "game"
-},
-{
-"t": "Сыграть в Gartic.io и угадать 3 рисунка",
-"u": "https://gartic.io",
-"k": "game"
-},
-{
 "t": "Сыграть в Codenames с друзьями",
 "u": "https://codenames.game",
 "k": "game"
@@ -217,11 +182,6 @@
 },
 {
 "t": "Сыграть в Minecraft Classic с другом",
-"u": "https://classic.minecraft.net",
-"k": "game"
-},
-{
-"t": "Построить домик в Minecraft Classic",
 "u": "https://classic.minecraft.net",
 "k": "game"
 },
@@ -241,23 +201,8 @@
 "k": "game"
 },
 {
-"t": "Попробовать Paper.io",
-"u": "https://paper-io.com",
-"k": "game"
-},
-{
-"t": "Попробовать Hole.io",
-"u": "https://hole-io.com",
-"k": "game"
-},
-{
 "t": "Попробовать Krunker",
 "u": "https://krunker.io",
-"k": "game"
-},
-{
-"t": "Сыграть 3 матча в Shell Shockers",
-"u": "https://shellshock.io",
 "k": "game"
 },
 {
@@ -291,32 +236,17 @@
 "k": "game"
 },
 {
-"t": "Пройти гугловский дудл с котом-волшебником",
-"u": "https://duckduckgo.com/?q=%5CMagic%20Cat%20Academy%20google%20doodle",
-"k": "game"
-},
-{
-"t": "Пройти гугловский дудл «Кодинг для морковок»",
-"u": "https://duckduckgo.com/?q=%5Cgoogle%20doodle%20coding%20for%20carrots",
-"k": "game"
-},
-{
-"t": "Разминировать поле среднего уровня",
+"t": "Разминировать поле среднего уровня в Сапёре",
 "u": "https://minesweeper.online",
 "k": "game"
 },
 {
 "t": "Сыграть в Тетрис и побить свой рекорд",
-"u": "https://tetris.com/play-tetris",
+"u": "https://play.tetris.com/",
 "k": "game"
 },
 {
 "t": "Попробовать TETR.IO",
-"u": "https://tetr.io",
-"k": "game"
-},
-{
-"t": "Сыграть в TETR.IO против живых людей",
 "u": "https://tetr.io",
 "k": "game"
 },
@@ -336,16 +266,6 @@
 "k": "game"
 },
 {
-"t": "Пройти первый уровень Doom",
-"u": "https://duckduckgo.com/?q=%5Cplay%20doom%20online%20browser",
-"k": "game"
-},
-{
-"t": "Сыграть в Pong против компьютера и выиграть",
-"u": "https://duckduckgo.com/?q=%5Cplay%20pong%20online",
-"k": "game"
-},
-{
 "t": "Поиграть в старую игру из детства",
 "u": "https://www.retrogames.cc",
 "k": "game"
@@ -356,18 +276,8 @@
 "k": "game"
 },
 {
-"t": "Пройти 3 уровня в Angry Birds",
-"u": "https://duckduckgo.com/?q=%5Cangry%20birds%20play%20online%20browser",
-"k": "game"
-},
-{
 "t": "Пройти 3 уровня в Happy Wheels",
 "u": "https://duckduckgo.com/?q=%5Chappy%20wheels%20play%20online",
-"k": "game"
-},
-{
-"t": "Пройти уровень в Hill Climb Racing",
-"u": "https://duckduckgo.com/?q=%5Chill%20climb%20racing%20play%20online",
 "k": "game"
 },
 {
@@ -381,32 +291,12 @@
 "k": "game"
 },
 {
-"t": "Попробовать Bloxorz",
-"u": "https://duckduckgo.com/?q=%5Cbloxorz%20play%20online",
-"k": "game"
-},
-{
-"t": "Попробовать Flow Free",
-"u": "https://duckduckgo.com/?q=%5Cflow%20free%20play%20online",
-"k": "game"
-},
-{
-"t": "Пройти «Ханойскую башню» из 6 дисков",
-"u": "https://www.mathsisfun.com/games/towerofhanoi.html",
-"k": "game"
-},
-{
 "t": "Найти в Cookie Clicker золотое печенье",
 "u": "https://orteil.dashnet.org/cookieclicker/",
 "k": "game"
 },
 {
 "t": "Сыграть в A Dark Room",
-"u": "https://adarkroom.doublespeakgames.com",
-"k": "game"
-},
-{
-"t": "Сыграть в A Dark Room и встретить незнакомца",
 "u": "https://adarkroom.doublespeakgames.com",
 "k": "game"
 },
@@ -421,7 +311,7 @@
 "k": "game"
 },
 {
-"t": "Пройти-игру «Spent» про жизнь на минимальную зарплату",
+"t": "Пройти игру «Spent» про жизнь на минимальную зарплату",
 "u": "https://playspent.org",
 "k": "game"
 },
@@ -451,22 +341,7 @@
 "k": "game"
 },
 {
-"t": "Поиграть в нарды",
-"u": "https://www.backgammongalaxy.com",
-"k": "game"
-},
-{
-"t": "Поиграть в го 9×9 с ботом",
-"u": "https://online-go.com",
-"k": "game"
-},
-{
 "t": "Сыграть в «Морской бой» с другом",
-"u": "https://papergames.io",
-"k": "game"
-},
-{
-"t": "Сыграть в «Четыре в ряд»",
 "u": "https://papergames.io",
 "k": "game"
 },
@@ -496,19 +371,9 @@
 "k": "game"
 },
 {
-"t": "Сыграть в Akinator, загадав выдуманного персонажа",
-"u": "https://akinator.com",
-"k": "game"
-},
-{
 "t": "Сыграть в 20 вопросов с ChatGPT",
 "u": "https://chatgpt.com",
 "k": "site"
-},
-{
-"t": "Собрать 50 элементов в Little Alchemy 2",
-"u": "https://littlealchemy2.com",
-"k": "game"
 },
 {
 "t": "Получить человека в Little Alchemy 2",
@@ -551,31 +416,6 @@
 "k": "game"
 },
 {
-"t": "Пройти любую мини-игру из Google Arts & Culture",
-"u": "https://artsandculture.google.com/play",
-"k": "game"
-},
-{
-"t": "Собрать пазл из картины в Puzzle Party от Google Arts & Culture",
-"u": "https://duckduckgo.com/?q=%5CPuzzle%20Party%20google%20arts%20and%20culture",
-"k": "game"
-},
-{
-"t": "Сыграть одну партию на Board Game Arena в простую игру, которую не знал",
-"u": "https://boardgamearena.com",
-"k": "game"
-},
-{
-"t": "Проголосовать 10 раз в Internet Roadtrip и посмотреть, куда заехала машина",
-"u": "https://neal.fun/internet-roadtrip/",
-"k": "game"
-},
-{
-"t": "Попробовать Geoguessr-подобную игру Globle Capitals",
-"u": "https://duckduckgo.com/?q=%5Cgloble%20capitals%20game",
-"k": "game"
-},
-{
 "t": "Отгадать Wordle на английском",
 "u": "https://www.nytimes.com/games/wordle/",
 "k": "game"
@@ -586,27 +426,12 @@
 "k": "game"
 },
 {
-"t": "Угадать слово в Wordle с первой попытки, если повезёт",
-"u": "https://www.nytimes.com/games/wordle/",
-"k": "game"
-},
-{
-"t": "Сыграть в Worldle, Wordle и Globle подряд и посчитать общий счёт",
-"u": "https://worldle.teuteuf.fr",
-"k": "game"
-},
-{
 "t": "Угадать слово в Quordle, все четыре",
 "u": "https://www.merriam-webster.com/games/quordle/",
 "k": "game"
 },
 {
-"t": "Попробовать Octordle: 8 слов сразу",
-"u": "https://octordle.com",
-"k": "game"
-},
-{
-"t": "Решить сегодняшний Waffle за 10 ходов и меньше",
+"t": "Решить сегодняшний Waffle",
 "u": "https://wafflegame.net",
 "k": "game"
 },
@@ -676,11 +501,6 @@
 "k": "game"
 },
 {
-"t": "Сыграть в Weaver: превратить одно слово в другое по одной букве",
-"u": "https://wordwormdormdork.com",
-"k": "game"
-},
-{
 "t": "Пройти сегодняшний Krillion",
 "u": "https://duckduckgo.com/?q=%5CKrillion%20daily%20trivia%20game",
 "k": "game"
@@ -688,11 +508,6 @@
 {
 "t": "Найти в Krillion ответ «один на криллион»",
 "u": "https://duckduckgo.com/?q=%5CKrillion%20daily%20trivia%20game",
-"k": "game"
-},
-{
-"t": "Сыграть 5 раундов в Zoomtastic",
-"u": "https://duckduckgo.com/?q=%5Czoomtastic%20game",
 "k": "game"
 },
 {
@@ -721,11 +536,6 @@
 "k": "read"
 },
 {
-"t": "Набрать на Monkeytype 30 секунд без единой ошибки",
-"u": "https://monkeytype.com",
-"k": "test"
-},
-{
 "t": "Проверить скорость печати на Monkeytype",
 "u": "https://monkeytype.com",
 "k": "test"
@@ -741,17 +551,7 @@
 "k": "game"
 },
 {
-"t": "Пройти любой квиз на Sporcle про страны",
-"u": "https://www.sporcle.com",
-"k": "game"
-},
-{
 "t": "Назвать все страны мира на Sporcle за 15 минут",
-"u": "https://www.sporcle.com",
-"k": "game"
-},
-{
-"t": "Пройти квиз «Назови все страны по форме» на Sporcle",
 "u": "https://www.sporcle.com",
 "k": "game"
 },
@@ -776,7 +576,7 @@
 "k": "game"
 },
 {
-"t": "Угадать художника по картине в игре Artle от Национальной галереи искусств",
+"t": "Угадать художника по картине в Artle",
 "u": "https://www.nga.gov/artle.html",
 "k": "game"
 },
@@ -786,28 +586,13 @@
 "k": "game"
 },
 {
-"t": "Набрать 9 из 10 в игре dialed.gg на память цветов",
-"u": "https://dialed.gg",
-"k": "game"
-},
-{
 "t": "Пройти тест на реакцию в Human Benchmark и попасть ниже 250 мс",
 "u": "https://humanbenchmark.com/tests/reactiontime",
 "k": "test"
 },
 {
-"t": "Пройти Number Memory в Human Benchmark",
-"u": "https://humanbenchmark.com/tests/number-memory",
-"k": "test"
-},
-{
 "t": "Пройти Chimp Test в Human Benchmark",
 "u": "https://humanbenchmark.com/tests/chimp",
-"k": "test"
-},
-{
-"t": "Пройти Visual Memory в Human Benchmark",
-"u": "https://humanbenchmark.com/tests/memory",
 "k": "test"
 },
 {
@@ -893,23 +678,8 @@
 "k": "video"
 },
 {
-"t": "Посмотреть, как рисуют песком",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D1%80%D0%B8%D1%81%D1%83%D1%8E%D1%82%20%D0%BF%D0%B5%D1%81%D0%BA%D0%BE%D0%BC",
-"k": "video"
-},
-{
 "t": "Посмотреть, как делают юрту",
 "u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%D1%82%20%D1%8E%D1%80%D1%82%D1%83",
-"k": "video"
-},
-{
-"t": "Посмотреть, как делают мультфильм в технике стоп-моушн",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%D1%82%20%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%D0%B2%20%D1%82%D0%B5%D1%85%D0%BD%D0%B8%D0%BA%D0%B5%20%D1%81%D1%82%D0%BE%D0%BF-%D0%BC%D0%BE%D1%83%D1%88%D0%BD",
-"k": "video"
-},
-{
-"t": "Посмотреть, как реставрируют старую игрушку или приставку",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D1%80%D0%B5%D1%81%D1%82%D0%B0%D0%B2%D1%80%D0%B8%D1%80%D1%83%D1%8E%D1%82%20%D1%81%D1%82%D0%B0%D1%80%D1%83%D1%8E%20%D0%B8%D0%B3%D1%80%D1%83%D1%88%D0%BA%D1%83%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D1%83",
 "k": "video"
 },
 {
@@ -923,23 +693,8 @@
 "k": "video"
 },
 {
-"t": "Посмотреть, как делают гитару вручную",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B4%D0%B5%D0%BB%D0%B0%D1%8E%D1%82%20%D0%B3%D0%B8%D1%82%D0%B0%D1%80%D1%83%20%D0%B2%D1%80%D1%83%D1%87%D0%BD%D1%83%D1%8E",
-"k": "video"
-},
-{
-"t": "Посмотреть, как печатают на 3D-принтере большую деталь",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D0%B5%D1%87%D0%B0%D1%82%D0%B0%D1%8E%D1%82%20%D0%BD%D0%B0%203D-%D0%BF%D1%80%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D1%83%D1%8E%20%D0%B4%D0%B5%D1%82%D0%B0%D0%BB%D1%8C",
-"k": "video"
-},
-{
 "t": "Посмотреть, как гончар делает кружку на круге",
 "u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B3%D0%BE%D0%BD%D1%87%D0%B0%D1%80%20%D0%B4%D0%B5%D0%BB%D0%B0%D0%B5%D1%82%20%D0%BA%D1%80%D1%83%D0%B6%D0%BA%D1%83%20%D0%BD%D0%B0%20%D0%BA%D1%80%D1%83%D0%B3%D0%B5",
-"k": "video"
-},
-{
-"t": "Посмотреть, как собирают компьютер из коробки до первого запуска",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D1%81%D0%BE%D0%B1%D0%B8%D1%80%D0%B0%D1%8E%D1%82%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%20%D0%B8%D0%B7%20%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B8%20%D0%B4%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B2%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0",
 "k": "video"
 },
 {
@@ -993,16 +748,6 @@
 "k": "video"
 },
 {
-"t": "Посмотреть подборку самых нелепых падений на свадьбах",
-"u": "https://www.youtube.com/results?search_query=%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%D0%BA%D1%83%20%D1%81%D0%B0%D0%BC%D1%8B%D1%85%20%D0%BD%D0%B5%D0%BB%D0%B5%D0%BF%D1%8B%D1%85%20%D0%BF%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B9%20%D0%BD%D0%B0%20%D1%81%D0%B2%D0%B0%D0%B4%D1%8C%D0%B1%D0%B0%D1%85",
-"k": "video"
-},
-{
-"t": "Посмотреть подборку «Люди, которые нашли что-то странное дома»",
-"u": "https://www.youtube.com/results?search_query=%D0%BF%D0%BE%D0%B4%D0%B1%D0%BE%D1%80%D0%BA%D1%83%20%C2%AB%D0%9B%D1%8E%D0%B4%D0%B8%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B5%20%D0%BD%D0%B0%D1%88%D0%BB%D0%B8%20%D1%87%D1%82%D0%BE-%D1%82%D0%BE%20%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5%20%D0%B4%D0%BE%D0%BC%D0%B0%C2%BB",
-"k": "video"
-},
-{
 "t": "Посмотреть 10 минут нарезки с неудачными дублями из любимого фильма",
 "u": "https://www.youtube.com/results?search_query=%D0%BD%D0%B0%D1%80%D0%B5%D0%B7%D0%BA%D0%B8%20%D1%81%20%D0%BD%D0%B5%D1%83%D0%B4%D0%B0%D1%87%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%B4%D1%83%D0%B1%D0%BB%D1%8F%D0%BC%D0%B8%20%D0%B8%D0%B7%20%D0%BB%D1%8E%D0%B1%D0%B8%D0%BC%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0",
 "k": "video"
@@ -1018,18 +763,8 @@
 "k": "video"
 },
 {
-"t": "Посмотреть, как домино падает 300 000 штук подряд",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B4%D0%BE%D0%BC%D0%B8%D0%BD%D0%BE%20%D0%BF%D0%B0%D0%B4%D0%B0%D0%B5%D1%82%20300%20000%20%D1%88%D1%82%D1%83%D0%BA%20%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4",
-"k": "video"
-},
-{
 "t": "Посмотреть видео с самыми сложными машинами Голдберга",
 "u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D1%81%20%D1%81%D0%B0%D0%BC%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BB%D0%BE%D0%B6%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%20%D0%93%D0%BE%D0%BB%D0%B4%D0%B1%D0%B5%D1%80%D0%B3%D0%B0",
-"k": "video"
-},
-{
-"t": "Посмотреть, как проходит гонка на газонокосилках",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%BF%D1%80%D0%BE%D1%85%D0%BE%D0%B4%D0%B8%D1%82%20%D0%B3%D0%BE%D0%BD%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%B3%D0%B0%D0%B7%D0%BE%D0%BD%D0%BE%D0%BA%D0%BE%D1%81%D0%B8%D0%BB%D0%BA%D0%B0%D1%85",
 "k": "video"
 },
 {
@@ -1048,33 +783,13 @@
 "k": "video"
 },
 {
-"t": "Посмотреть 15 минут стендапа на незнакомом языке с субтитрами",
-"u": "https://www.youtube.com/results?search_query=%D1%81%D1%82%D0%B5%D0%BD%D0%B4%D0%B0%D0%BF%D0%B0%20%D0%BD%D0%B0%20%D0%BD%D0%B5%D0%B7%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D0%BE%D0%BC%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5%20%D1%81%20%D1%81%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D0%B0%D0%BC%D0%B8",
-"k": "video"
-},
-{
 "t": "Посмотреть TED-выступление на тему, о которой не думал",
 "u": "https://www.youtube.com/results?search_query=TED-%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BD%D0%B0%20%D1%82%D0%B5%D0%BC%D1%83%2C%20%D0%BE%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%BD%D0%B5%20%D0%B4%D1%83%D0%BC%D0%B0%D0%BB",
 "k": "video"
 },
 {
-"t": "Посмотреть видео в жанре, который никогда не смотришь",
-"u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%B2%20%D0%B6%D0%B0%D0%BD%D1%80%D0%B5%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D0%BD%D0%B8%D0%BA%D0%BE%D0%B3%D0%B4%D0%B0%20%D0%BD%D0%B5%20%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B8%D1%88%D1%8C",
-"k": "video"
-},
-{
-"t": "Посмотреть музыкальный клип с самым маленьким числом просмотров, какой найдёшь",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BB%D0%B8%D0%BF%20%D1%81%20%D1%81%D0%B0%D0%BC%D1%8B%D0%BC%20%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%BC%20%D1%87%D0%B8%D1%81%D0%BB%D0%BE%D0%BC%20%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2%2C%20%D0%BA%D0%B0%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B0%D0%B9%D0%B4%D1%91%D1%88%D1%8C",
-"k": "video"
-},
-{
 "t": "Найти и посмотреть видео с нулём просмотров",
 "u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D1%81%20%D0%BD%D1%83%D0%BB%D1%91%D0%BC%20%D0%BF%D1%80%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%BE%D0%B2",
-"k": "video"
-},
-{
-"t": "Посмотреть видео на скорости 0,25 и найти, что пропускал",
-"u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%20%D0%BD%D0%B0%20%D1%81%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8%200%2C25%20%D0%B8%20%D0%BD%D0%B0%D0%B9%D1%82%D0%B8%2C%20%D1%87%D1%82%D0%BE%20%D0%BF%D1%80%D0%BE%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%BB",
 "k": "video"
 },
 {
@@ -1108,11 +823,6 @@
 "k": "video"
 },
 {
-"t": "Посмотреть сцену с лестницей из «Броненосца „Потёмкин“»",
-"u": "https://www.youtube.com/results?search_query=%D1%81%D1%86%D0%B5%D0%BD%D1%83%20%D1%81%20%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9%20%D0%B8%D0%B7%20%C2%AB%D0%91%D1%80%D0%BE%D0%BD%D0%B5%D0%BD%D0%BE%D1%81%D1%86%D0%B0%20%E2%80%9E%D0%9F%D0%BE%D1%82%D1%91%D0%BC%D0%BA%D0%B8%D0%BD%E2%80%9C%C2%BB",
-"k": "video"
-},
-{
 "t": "Посмотреть первые 15 минут любого фильма Хичкока",
 "u": "https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%80%D0%B2%D1%8B%D0%B5%2015%20%D0%BC%D0%B8%D0%BD%D1%83%D1%82%20%D0%BB%D1%8E%D0%B1%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0%20%D0%A5%D0%B8%D1%87%D0%BA%D0%BE%D0%BA%D0%B0",
 "k": "video"
@@ -1128,16 +838,6 @@
 "k": "video"
 },
 {
-"t": "Посмотреть 10 минут фильма на языке, которого не знаешь, с субтитрами",
-"u": "https://www.youtube.com/results?search_query=%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0%20%D0%BD%D0%B0%20%D1%8F%D0%B7%D1%8B%D0%BA%D0%B5%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B5%20%D0%B7%D0%BD%D0%B0%D0%B5%D1%88%D1%8C%2C%20%D1%81%20%D1%81%D1%83%D0%B1%D1%82%D0%B8%D1%82%D1%80%D0%B0%D0%BC%D0%B8",
-"k": "video"
-},
-{
-"t": "Посмотреть танцевальную сцену из индийского фильма",
-"u": "https://www.youtube.com/results?search_query=%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D1%81%D1%86%D0%B5%D0%BD%D1%83%20%D0%B8%D0%B7%20%D0%B8%D0%BD%D0%B4%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0",
-"k": "video"
-},
-{
 "t": "Посмотреть 10 минут фильма ужасов в темноте",
 "u": "https://www.youtube.com/results?search_query=%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0%20%D1%83%D0%B6%D0%B0%D1%81%D0%BE%D0%B2%20%D0%B2%20%D1%82%D0%B5%D0%BC%D0%BD%D0%BE%D1%82%D0%B5",
 "k": "video"
@@ -1150,16 +850,11 @@
 {
 "t": "Посмотреть видео, где оркестр играет музыку из Super Mario",
 "u": "https://duckduckgo.com/?q=%5Csuper%20mario%20bros%20play%20online",
-"k": "game"
+"k": "video"
 },
 {
 "t": "Посмотреть, как человек играет на терменвоне",
 "u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%20%D0%B8%D0%B3%D1%80%D0%B0%D0%B5%D1%82%20%D0%BD%D0%B0%20%D1%82%D0%B5%D1%80%D0%BC%D0%B5%D0%BD%D0%B2%D0%BE%D0%BD%D0%B5",
-"k": "video"
-},
-{
-"t": "Посмотреть, как звучит самый большой орган в мире",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B7%D0%B2%D1%83%D1%87%D0%B8%D1%82%20%D1%81%D0%B0%D0%BC%D1%8B%D0%B9%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D0%BE%D1%80%D0%B3%D0%B0%D0%BD%20%D0%B2%20%D0%BC%D0%B8%D1%80%D0%B5",
 "k": "video"
 },
 {
@@ -1173,28 +868,8 @@
 "k": "video"
 },
 {
-"t": "Посмотреть выступление человека, который играет на пиле",
-"u": "https://www.youtube.com/results?search_query=%D0%B2%D1%8B%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D1%87%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%D0%B0%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D0%B8%D0%B3%D1%80%D0%B0%D0%B5%D1%82%20%D0%BD%D0%B0%20%D0%BF%D0%B8%D0%BB%D0%B5",
-"k": "video"
-},
-{
-"t": "Посмотреть, как выглядит самый маленький работающий автомобиль",
-"u": "https://www.youtube.com/results?search_query=%2C%20%D0%BA%D0%B0%D0%BA%20%D0%B2%D1%8B%D0%B3%D0%BB%D1%8F%D0%B4%D0%B8%D1%82%20%D1%81%D0%B0%D0%BC%D1%8B%D0%B9%20%D0%BC%D0%B0%D0%BB%D0%B5%D0%BD%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D0%B8%D0%BB%D1%8C",
-"k": "video"
-},
-{
 "t": "Посмотреть видео, как роботы Boston Dynamics танцуют",
 "u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%2C%20%D0%BA%D0%B0%D0%BA%20%D1%80%D0%BE%D0%B1%D0%BE%D1%82%D1%8B%20Boston%20Dynamics%20%D1%82%D0%B0%D0%BD%D1%86%D1%83%D1%8E%D1%82",
-"k": "video"
-},
-{
-"t": "Посмотреть видео, как рисуют портрет одной линией",
-"u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%2C%20%D0%BA%D0%B0%D0%BA%20%D1%80%D0%B8%D1%81%D1%83%D1%8E%D1%82%20%D0%BF%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82%20%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9%20%D0%BB%D0%B8%D0%BD%D0%B8%D0%B5%D0%B9",
-"k": "video"
-},
-{
-"t": "Посмотреть видео, как художник рисует гиперреалистичный глаз",
-"u": "https://www.youtube.com/results?search_query=%D0%B2%D0%B8%D0%B4%D0%B5%D0%BE%2C%20%D0%BA%D0%B0%D0%BA%20%D1%85%D1%83%D0%B4%D0%BE%D0%B6%D0%BD%D0%B8%D0%BA%20%D1%80%D0%B8%D1%81%D1%83%D0%B5%D1%82%20%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D1%80%D0%B5%D0%B0%D0%BB%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%BD%D1%8B%D0%B9%20%D0%B3%D0%BB%D0%B0%D0%B7",
 "k": "video"
 },
 {
@@ -1228,21 +903,6 @@
 "k": "video"
 },
 {
-"t": "Посмотреть мультфильм «Каникулы Бонифация»",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%C2%AB%D0%9A%D0%B0%D0%BD%D0%B8%D0%BA%D1%83%D0%BB%D1%8B%20%D0%91%D0%BE%D0%BD%D0%B8%D1%84%D0%B0%D1%86%D0%B8%D1%8F%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть мультфильм «Шпионские страсти»",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%C2%AB%D0%A8%D0%BF%D0%B8%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%B5%20%D1%81%D1%82%D1%80%D0%B0%D1%81%D1%82%D0%B8%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть мультфильм «Крылья, ноги и хвосты»",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%C2%AB%D0%9A%D1%80%D1%8B%D0%BB%D1%8C%D1%8F%2C%20%D0%BD%D0%BE%D0%B3%D0%B8%20%D0%B8%20%D1%85%D0%B2%D0%BE%D1%81%D1%82%D1%8B%C2%BB",
-"k": "video"
-},
-{
 "t": "Посмотреть первую серию «Ну, погоди!»",
 "u": "https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%80%D0%B2%D1%83%D1%8E%20%D1%81%D0%B5%D1%80%D0%B8%D1%8E%20%C2%AB%D0%9D%D1%83%2C%20%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B8%21%C2%BB",
 "k": "video"
@@ -1273,11 +933,6 @@
 "k": "video"
 },
 {
-"t": "Посмотреть короткометражку Pixar «Птички»",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%AB%D0%9F%D1%82%D0%B8%D1%87%D0%BA%D0%B8%C2%BB",
-"k": "video"
-},
-{
 "t": "Посмотреть короткометражку Pixar «Игра Джери»",
 "u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%AB%D0%98%D0%B3%D1%80%D0%B0%20%D0%94%D0%B6%D0%B5%D1%80%D0%B8%C2%BB",
 "k": "video"
@@ -1290,21 +945,6 @@
 {
 "t": "Посмотреть короткометражку Pixar «Kitbull»",
 "u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%ABKitbull%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть короткометражку Pixar «Purl»",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%ABPurl%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть короткометражку Pixar «Float»",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%ABFloat%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть короткометражку Pixar «Wind»",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20Pixar%20%C2%ABWind%C2%BB",
 "k": "video"
 },
 {
@@ -1378,18 +1018,8 @@
 "k": "video"
 },
 {
-"t": "Посмотреть мультфильм Blender «Spring»",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20Blender%20%C2%ABSpring%C2%BB",
-"k": "video"
-},
-{
 "t": "Посмотреть мультфильм Blender «Sprite Fright»",
 "u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20Blender%20%C2%ABSprite%20Fright%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть мультфильм Blender «Caminandes»",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20Blender%20%C2%ABCaminandes%C2%BB",
 "k": "video"
 },
 {
@@ -1410,31 +1040,6 @@
 {
 "t": "Посмотреть короткометражку, получившую «Оскар»",
 "u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%2C%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D0%B2%D1%88%D1%83%D1%8E%20%C2%AB%D0%9E%D1%81%D0%BA%D0%B0%D1%80%C2%BB",
-"k": "video"
-},
-{
-"t": "Посмотреть короткометражку из Японии",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20%D0%B8%D0%B7%20%D0%AF%D0%BF%D0%BE%D0%BD%D0%B8%D0%B8",
-"k": "video"
-},
-{
-"t": "Посмотреть короткометражку из Ирана",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B0%D0%B6%D0%BA%D1%83%20%D0%B8%D0%B7%20%D0%98%D1%80%D0%B0%D0%BD%D0%B0",
-"k": "video"
-},
-{
-"t": "Посмотреть студенческий мультфильм из школы Gobelins",
-"u": "https://www.youtube.com/results?search_query=%D1%81%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%D0%B8%D0%B7%20%D1%88%D0%BA%D0%BE%D0%BB%D1%8B%20Gobelins",
-"k": "video"
-},
-{
-"t": "Посмотреть короткий мультфильм на канале CGMeetup или CGBros",
-"u": "https://www.youtube.com/results?search_query=%D0%BA%D0%BE%D1%80%D0%BE%D1%82%D0%BA%D0%B8%D0%B9%20%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B5%20CGMeetup%20%D0%B8%D0%BB%D0%B8%20CGBros",
-"k": "video"
-},
-{
-"t": "Посмотреть мультфильм детства и понять, о чём он на самом деле",
-"u": "https://www.youtube.com/results?search_query=%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%20%D0%B4%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B0%20%D0%B8%20%D0%BF%D0%BE%D0%BD%D1%8F%D1%82%D1%8C%2C%20%D0%BE%20%D1%87%D1%91%D0%BC%20%D0%BE%D0%BD%20%D0%BD%D0%B0%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BC%20%D0%B4%D0%B5%D0%BB%D0%B5",
 "k": "video"
 },
 {
@@ -1533,11 +1138,6 @@
 "k": "listen"
 },
 {
-"t": "Послушать 2 песни в жанре, который терпеть не можешь",
-"u": "https://www.youtube.com/results?search_query=2%20%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%20%D0%B2%20%D0%B6%D0%B0%D0%BD%D1%80%D0%B5%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%8B%D0%B9%20%D1%82%D0%B5%D1%80%D0%BF%D0%B5%D1%82%D1%8C%20%D0%BD%D0%B5%20%D0%BC%D0%BE%D0%B6%D0%B5%D1%88%D1%8C",
-"k": "listen"
-},
-{
 "t": "Послушать «Полёт шмеля» и попробовать насвистеть",
 "u": "https://www.youtube.com/results?search_query=%C2%AB%D0%9F%D0%BE%D0%BB%D1%91%D1%82%20%D1%88%D0%BC%D0%B5%D0%BB%D1%8F%C2%BB%20%D0%B8%20%D0%BF%D0%BE%D0%BF%D1%80%D0%BE%D0%B1%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%20%D0%BD%D0%B0%D1%81%D0%B2%D0%B8%D1%81%D1%82%D0%B5%D1%82%D1%8C",
 "k": "listen"
@@ -1550,11 +1150,6 @@
 {
 "t": "Послушать песню на кыргызском, которую раньше не слышал",
 "u": "https://www.youtube.com/results?search_query=%D0%BF%D0%B5%D1%81%D0%BD%D1%8E%20%D0%BD%D0%B0%20%D0%BA%D1%8B%D1%80%D0%B3%D1%8B%D0%B7%D1%81%D0%BA%D0%BE%D0%BC%2C%20%D0%BA%D0%BE%D1%82%D0%BE%D1%80%D1%83%D1%8E%20%D1%80%D0%B0%D0%BD%D1%8C%D1%88%D0%B5%20%D0%BD%D0%B5%20%D1%81%D0%BB%D1%8B%D1%88%D0%B0%D0%BB",
-"k": "listen"
-},
-{
-"t": "Послушать одну песню 5 раз подряд и посмотреть, надоест ли",
-"u": "https://www.youtube.com/results?search_query=%D0%BE%D0%B4%D0%BD%D1%83%20%D0%BF%D0%B5%D1%81%D0%BD%D1%8E%205%20%D1%80%D0%B0%D0%B7%20%D0%BF%D0%BE%D0%B4%D1%80%D1%8F%D0%B4%20%D0%B8%20%D0%BF%D0%BE%D1%81%D0%BC%D0%BE%D1%82%D1%80%D0%B5%D1%82%D1%8C%2C%20%D0%BD%D0%B0%D0%B4%D0%BE%D0%B5%D1%81%D1%82%20%D0%BB%D0%B8",
 "k": "listen"
 },
 {
@@ -1574,8 +1169,8 @@
 "k": "listen"
 },
 {
-"t": "Послушать музыку 1960-х из Японии в Radiooooo",
-"u": "https://radiooooo.com",
+"t": "Послушать музыку случайной страны и десятилетия в Radiooooo",
+"u": "https://app.radiooooo.com/",
 "k": "listen"
 },
 {
@@ -1598,7 +1193,6 @@
 "u": "https://www.youtube.com/results?search_query=%D0%BA%D0%B0%D1%80%D0%B0%D0%BE%D0%BA%D0%B5",
 "k": "video"
 },
-"Станцевать под одну песню одному в комнате",
 "Включить случайную песню и станцевать под неё до конца, что бы это ни было",
 {
 "t": "Поиграть в «Just Dance» на YouTube одну песню",
@@ -1612,7 +1206,6 @@
 },
 "Сделать плейлист из песен, которые слушал в школе",
 "Сделать плейлист на поездку, где ни одна песня не повторяет исполнителя",
-"Сделать плейлист из 10 песен на языках, которых не знаешь",
 "Сделать плейлист из 10 песен, по одной на каждый год твоей жизни, начиная со школы",
 {
 "t": "Заполнить тирлист мультфильмов детства на TierMaker",
@@ -1630,23 +1223,13 @@
 "k": "site"
 },
 {
-"t": "Заполнить на TierMaker тирлист вместе с другом и сравнить",
-"u": "https://tiermaker.com",
-"k": "site"
-},
-{
 "t": "Спеть оперу в Blob Opera",
 "u": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw",
 "k": "game"
 },
 {
-"t": "Записать мелодию в Blob Opera и отправить другу",
-"u": "https://artsandculture.google.com/experiment/blob-opera/AAHWrq360NcGbw",
-"k": "game"
-},
-{
 "t": "Подирижировать оркестром в Semi-Conductor",
-"u": "https://semiconductor.withgoogle.com",
+"u": "https://experiments.withgoogle.com/semi-conductor",
 "k": "game"
 },
 {
@@ -1705,13 +1288,11 @@
 "k": "site"
 },
 "Придумать и записать свой рэп-куплет на 8 строк",
-"Записать подкаст о чём угодно",
 "Записать голосовое, как ты читаешь новость голосом диктора",
 "Записать видео, где ты 30 секунд говоришь на выдуманном языке",
 "Нарисовать себя, не глядя на бумагу",
 "Нарисовать карту выдуманной страны",
 "Сделать панораму со своим двойником",
-"Снять видео замедленной съёмкой, как падает капля",
 {
 "t": "Открыть The Useless Web 10 раз подряд",
 "u": "https://theuselessweb.com",
@@ -1720,11 +1301,6 @@
 {
 "t": "Нажать Bored Button 5 раз и задержаться на лучшем сайте",
 "u": "https://www.boredbutton.com",
-"k": "site"
-},
-{
-"t": "Открыть This Person Does Not Exist и найти лицо, которое выдаёт нейросеть",
-"u": "https://thispersondoesnotexist.com",
 "k": "site"
 },
 {
@@ -1754,11 +1330,7 @@
 },
 "Найти свою самую первую фотографию в интернете",
 "Найти свой первый ник в интернете и погуглить его",
-{
-"t": "Посмотреть свои фото пятилетней давности",
-"u": "https://www.youtube.com/results?search_query=%D1%81%D0%B2%D0%BE%D0%B8%20%D1%84%D0%BE%D1%82%D0%BE%20%D0%BF%D1%8F%D1%82%D0%B8%D0%BB%D0%B5%D1%82%D0%BD%D0%B5%D0%B9%20%D0%B4%D0%B0%D0%B2%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
-"k": "video"
-},
+"Посмотреть свои фото пятилетней давности",
 "Узнать, что случилось в год твоего рождения",
 {
 "t": "Узнать, что такое дежавю и откуда оно берётся",
@@ -1768,11 +1340,6 @@
 {
 "t": "Написать первую программу «Привет, мир» на Python",
 "u": "https://www.online-python.com",
-"k": "site"
-},
-{
-"t": "Пройти первый урок японского в Duolingo",
-"u": "https://www.duolingo.com",
 "k": "site"
 },
 {
@@ -1790,12 +1357,9 @@
 "u": "https://ru.wikipedia.org/w/index.php?search=%D0%90%D0%B7%D0%B1%D1%83%D0%BA%D0%B0%20%D0%9C%D0%BE%D1%80%D0%B7%D0%B5",
 "k": "read"
 },
-"Попробовать набрать текст голосом",
 "Купить в магазине продукт, который ни разу не пробовал",
 "Сделать холодный душ хотя бы 30 секунд",
-"Принять контрастный душ: 3 раза холодная и горячая",
 "Опустить лицо в миску с холодной водой на 15 секунд",
-"Подержать руки в ледяной воде минуту",
 {
 "t": "Сделать дыхание Вима Хофа",
 "u": "https://www.youtube.com/results?search_query=Wim%20Hof%20guided%20breathing",
@@ -1808,20 +1372,13 @@
 "u": "https://www.youtube.com/results?search_query=box%20breathing%205%20minutes",
 "k": "video"
 },
-"Почистить зубы недоминантной рукой",
 "Почистить зубы с закрытыми глазами",
 "Пройтись 5 минут с закрытыми глазами по квартире, держась за стены",
-"Пройтись по квартире задом наперёд 5 минут",
 "Посмотреть себе в глаза в зеркало 2 минуты, не отводя взгляд",
 "Надеть носки разного цвета и никому не объяснять",
-"Надеть вещь, которую никогда не надевал",
-"Сделать себе другую причёску или пробор и сфотографироваться",
-"Сделать селфи с самым странным лицом и поставить на аватарку на день",
 "Не сказать ни слова 15 минут, даже если кто-то спросит",
 "Говорить только шёпотом 10 минут",
 "Отвечать 15 минут на все сообщения только голосовыми",
-"15 минут отвечать на все вопросы только «да» или «нет»",
-"Написать имя недоминантной рукой 10 раз и сравнить первую и последнюю попытку",
 {
 "t": "Научиться свистеть двумя пальцами",
 "u": "https://www.youtube.com/results?search_query=%D0%BA%D0%B0%D0%BA%20%D1%81%D0%B2%D0%B8%D1%81%D1%82%D0%B5%D1%82%D1%8C%20%D0%B4%D0%B2%D1%83%D0%BC%D1%8F%20%D0%BF%D0%B0%D0%BB%D1%8C%D1%86%D0%B0%D0%BC%D0%B8",
@@ -1875,11 +1432,6 @@
 "t": "Сочинить в Suno песню про свой сегодняшний день и послушать",
 "u": "https://suno.com",
 "k": "site"
-},
-{
-"t": "Выведать у нейросети пароль в игре Gandalf хотя бы на 3 уровнях",
-"u": "https://gandalf.lakera.ai",
-"k": "game"
 },
 {
 "t": "Придумать мем с самим собой и сгенерировать его в ChatGPT",
@@ -2038,8 +1590,8 @@
 "k": "listen"
 },
 {
-"t": "Пройти тест на афантазию: можешь ли ты представлять картинки в голове",
-"u": "https://aphantasia.com",
+"t": "Проверить, есть ли у тебя афантазия: представить лошадь и сравнить с картинками",
+"u": "https://aphantasia.com/visualize",
 "k": "test"
 },
 {
